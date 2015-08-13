@@ -7,6 +7,9 @@ $ git clone https://github.com/jungsikchoi/IOzone-mmap.git
 ## Compile
 
 ```
+$ cd IOzone-mmap
+```
+```
 $ make linux-AMD64
 ```
 
